@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Food Based Calories Analysis System</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app-container">
+
+<!-- PAGE 1 BMI -->
+
+<div id="page1">
+
+<h1>Health Intelligence</h1>
+
+<label>Weight (kg)</label>
+<input type="number" id="weight">
+
+<label>Height (cm)</label>
+<input type="number" id="height">
+
+<label>Age</label>
+<input type="number" id="age">
+
+<label>Gender</label>
+<select id="gender">
+<option value="female">Female</option>
+<option value="male">Male</option>
+</select>
+
+<br><br>
+
+<button onclick="calculateAnalysis()">Analyze</button>
+
+<div id="results" class="hidden">
+
+<h2>BMI: <span id="bmi-val"></span></h2>
+
+<h3 id="bmi-status"></h3>
+
+<p>Daily Calories Need: <span id="need-val"></span></p>
+
+<br>
+
+<button onclick="showPage2()">Go To Food Tracker</button>
+
+</div>
+
+</div>
+
+
+<!-- PAGE 2 FOOD TRACKER -->
+
+<div id="page2" class="hidden">
+
+<h1>Food Calories Tracker</h1>
+
+<div id="foodGrid">
+
+<div class="food-item"><p>Idli (60 kcal)</p><input type="number" id="idli"></div>
+<div class="food-item"><p>Dosa (120 kcal)</p><input type="number" id="dosa"></div>
+<div class="food-item"><p>Vada (140 kcal)</p><input type="number" id="vada"></div>
+<div class="food-item"><p>Poori (125 kcal)</p><input type="number" id="poori"></div>
+<div class="food-item"><p>Upma (190 kcal)</p><input type="number" id="upma"></div>
+<div class="food-item"><p>Banana (105 kcal)</p><input type="number" id="banana"></div>
+<div class="food-item"><p>Boiled Egg (78 kcal)</p><input type="number" id="egg"></div>
+<div class="food-item"><p>Samosa (250 kcal)</p><input type="number" id="samosa"></div>
+<div class="food-item"><p>Apple (95 kcal)</p><input type="number" id="apple"></div>
+<div class="food-item"><p>Orange (62 kcal)</p><input type="number" id="orange"></div>
+<div class="food-item"><p>Milk (150 kcal)</p><input type="number" id="milk"></div>
+<div class="food-item"><p>Bread (80 kcal)</p><input type="number" id="bread"></div>
+<div class="food-item"><p>Rice (206 kcal)</p><input type="number" id="rice"></div>
+<div class="food-item"><p>Chapati (120 kcal)</p><input type="number" id="chapati"></div>
+<div class="food-item"><p>Chicken Curry (240 kcal)</p><input type="number" id="chicken"></div>
+<div class="food-item"><p>Paneer (265 kcal)</p><input type="number" id="paneer"></div>
+<div class="food-item"><p>Curd (98 kcal)</p><input type="number" id="curd"></div>
+<div class="food-item"><p>Almonds (70 kcal)</p><input type="number" id="almonds"></div>
+<div class="food-item"><p>Pizza (285 kcal)</p><input type="number" id="pizza"></div>
+<div class="food-item"><p>Burger (295 kcal)</p><input type="number" id="burger"></div>
+
+</div>
+
+<br>
+
+<button onclick="calculateFood()">Calculate Calories</button>
+
+<h2>Total Calories: <span id="total-consumed">0</span></h2>
+
+<p>Daily Target: <span id="daily-target"></span></p>
+
+<h3 id="food-status"></h3>
+<p id="food-review"></p>
+
+<button onclick="resetFood()">Reset</button>
+
+<br><br>
+
+<h2>Water Intake</h2>
+
+<button onclick="addWater()">+</button>
+<button onclick="removeWater()">-</button>
+
+<h3 id="water-count">0 / 8 Glasses</h3>
+
+<br><br>
+
+<a href="exercise.html">
+<button>View Fitness Tips</button>
+</a>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
